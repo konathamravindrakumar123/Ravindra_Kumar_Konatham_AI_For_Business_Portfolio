@@ -106,7 +106,7 @@ All seven completed projects, including the supporting materials and Google Cola
 
 **Google Drive – AI for Business Portfolio:**
 
-[View All Completed Projects on Google Drive](https://drive.google.com/drive/folders/1GGOc1T8YLRW95rlY4lBWcdasd5mnZ4nT?usp=sharing)
+[View All Completed Projects on Google Drive](https://drive.google.com/drive/folders/1GGOc1T8YLRW95rlY4lBWcdasd5mnZ4nT?usp=sharing)<br>
 
 ## Conclusion
 
