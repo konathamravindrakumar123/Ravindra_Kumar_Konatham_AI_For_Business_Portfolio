@@ -1,7 +1,9 @@
 # Applied AI Solutions for Business and Technology
 
-**Student Name: Ravindra Kumar Konatham**  
+**Student Name: Ravindra Kumar Konatham** 
+
 **University: Southwest Baptist University**
+
 **Course:CIS 5523-Applied AI Solutions for Business and Technology**
 
 ---
